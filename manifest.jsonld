@@ -36,7 +36,7 @@
             "type": "LinkedResource",
             "rel": "cover",
             "url": "https://raw.githubusercontent.com/semanticClimate/demo_book/main/assets/images/cover.jpg",
-            "encodingFormat": "images/jpg"
+            "encodingFormat": "image/jpeg"
         },
         {
             "type": "LinkedResource",
