@@ -30,6 +30,31 @@
             font-weight: normal;
             text-decoration: none;
         }
+        .coverpage {
+            page-break-after: always;
+            page-break-before: avoid;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        .cover-image {
+            display: block;
+            width: 100%;
+            height: 100%;
+            max-width: 100%;
+            object-fit: contain;
+        }
+
+        @page :first {
+            margin: 0;
+            @top-center {
+                content: normal;
+            }
+            @bottom-center {
+                content: normal;
+            }
+        }
         .table-of-contents a {
             display: inline-flex;
             width: 100%;
@@ -100,6 +125,12 @@
 <base href="https://en.wikipedia.org/wiki/"/>
 </head>
 <body class="user-contents">
+<div class="coverpage frontmatter">
+    <img
+        src="https://raw.githubusercontent.com/semanticClimate/demo_book/main/assets/images/cover.jpg"
+        alt="Demo Book Cover"
+        class="cover-image"/>
+</div>    
 <div class="titlepage frontmatter">
 <h1 class="booktitle">Demo Book</h1>
 <h2 class="booksubtitle">semantic Encyclopedia: AR6/WG1/Chapter03</h2>
