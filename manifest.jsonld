@@ -24,13 +24,13 @@
             "type": [
                 "LinkedResource"
             ],
-            "url": "https://github.com/semanticClimate/demo_book/blob/main/assets/css/appaloosa.css"
+            "url": "assets/css/appaloosa.css"
         },
         {
             "type": [
                 "LinkedResource"
             ],
-            "url": "https://github.com/semanticClimate/demo_book/blob/main/assets/css/book.css"
+            "url": "assets/css/book.css"
         },
         {
             "type": "LinkedResource",
